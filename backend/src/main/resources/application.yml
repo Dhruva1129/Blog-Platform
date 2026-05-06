@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+spring:
+  data:
+    mongodb:
+      uri: ${env.MONGODB_URI}
+      database: blog_platform
+
+jwt:
+  secret: ${env.JWT_SECRET}
+  expiration: 86400000  # 24 hours in milliseconds
